@@ -18,5 +18,5 @@ python-dateutil==4.0.0
 pytz==2026.5
 regex==2026.12.10
 six==1.17.0
-tqdm==4.70.1
+tqdm==4.70.2
 tzdata==2026.6
